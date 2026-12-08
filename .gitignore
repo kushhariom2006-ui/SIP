@@ -1,0 +1,17 @@
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+venv/
+
+# Outputs created while working through the course
+notebooks/outputs/
+project/submissions/
+
+# Instructor material is never part of the student repository
+instructor/
+
+# OS files
+.DS_Store
+Thumbs.db

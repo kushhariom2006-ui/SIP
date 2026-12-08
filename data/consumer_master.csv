@@ -1,0 +1,101 @@
+meter_id,category,sanctioned_load_kw,feeder_id
+MTR001,Commercial,6.0,F4
+MTR002,Residential,1.5,F4
+MTR003,Commercial,5.0,F4
+MTR004,Residential,1.5,F2
+MTR005,Residential,3.5,F3
+MTR006,Small Industry,103.5,F2
+MTR007,Commercial,10.0,F4
+MTR008,Small Industry,45.5,F1
+MTR009,Residential,2.0,F4
+MTR010,Residential,4.0,F2
+MTR011,Commercial,27.0,F3
+MTR012,Small Industry,60.0,F1
+MTR013,Residential,2.0,F1
+MTR014,Commercial,11.5,F1
+MTR015,Residential,2.0,F1
+MTR016,Small Industry,71.5,F3
+MTR017,Residential,3.0,F1
+MTR018,Residential,1.5,F4
+MTR019,Residential,2.0,F2
+MTR020,Small Industry,46.0,F1
+MTR021,Commercial,8.5,F2
+MTR022,Residential,1.5,F3
+MTR023,Residential,2.0,F4
+MTR024,Residential,2.5,F2
+MTR025,Residential,3.0,F4
+MTR026,Small Industry,45.0,F4
+MTR027,Small Industry,62.0,F4
+MTR028,Residential,2.5,F3
+MTR029,Commercial,29.5,F3
+MTR030,Residential,2.5,F4
+MTR031,Small Industry,96.0,F2
+MTR032,Commercial,30.0,F2
+MTR033,Residential,2.5,F2
+MTR034,Residential,2.0,F1
+MTR035,Residential,3.0,F3
+MTR036,Commercial,10.5,F3
+MTR037,Residential,2.0,F4
+MTR038,Residential,2.0,F3
+MTR039,Commercial,7.5,F2
+MTR040,Residential,3.0,F3
+MTR041,Small Industry,94.0,F2
+MTR042,Commercial,5.5,F1
+MTR043,Residential,2.5,F2
+MTR044,Commercial,14.0,F1
+MTR045,Residential,2.0,F3
+MTR046,Residential,2.0,F3
+MTR047,Residential,2.5,F4
+MTR048,Residential,1.5,F3
+MTR049,Residential,1.5,F3
+MTR050,Residential,2.5,F3
+MTR051,Residential,2.5,F4
+MTR052,Residential,2.5,F1
+MTR053,Residential,3.0,F2
+MTR054,Small Industry,51.0,F3
+MTR055,Commercial,24.0,F2
+MTR056,Residential,2.0,F1
+MTR057,Residential,2.5,F4
+MTR058,Residential,3.0,F3
+MTR059,Commercial,5.0,F4
+MTR060,Residential,3.0,F2
+MTR061,Commercial,7.0,F3
+MTR062,Commercial,13.0,F3
+MTR063,Residential,2.0,F2
+MTR064,Residential,1.5,F1
+MTR065,Residential,2.5,F4
+MTR066,Commercial,6.0,F1
+MTR067,Residential,2.0,F4
+MTR068,Residential,1.5,F4
+MTR069,Commercial,5.0,F2
+MTR070,Commercial,7.0,F3
+MTR071,Small Industry,70.0,F3
+MTR072,Residential,2.5,F3
+MTR073,Residential,3.0,F4
+MTR074,Residential,2.0,F1
+MTR075,Residential,2.5,F2
+MTR076,Residential,2.5,F3
+MTR077,Residential,1.5,F4
+MTR078,Residential,2.0,F4
+MTR079,Residential,3.0,F1
+MTR080,Residential,1.5,F3
+MTR081,Commercial,7.0,F2
+MTR082,Commercial,4.5,F4
+MTR083,Residential,3.0,F3
+MTR084,Residential,2.0,F2
+MTR085,Residential,1.5,F2
+MTR086,Commercial,7.5,F1
+MTR087,Residential,2.5,F3
+MTR088,Residential,2.0,F1
+MTR089,Small Industry,56.0,F4
+MTR090,Small Industry,93.5,F3
+MTR091,Residential,2.0,F3
+MTR092,Residential,2.0,F4
+MTR093,Residential,2.5,F2
+MTR094,Residential,1.5,F4
+MTR095,Residential,1.5,F2
+MTR096,Small Industry,85.5,F3
+MTR097,Residential,1.5,F4
+MTR098,Residential,1.5,F1
+MTR099,Residential,2.5,F3
+MTR100,Residential,1.5,F4
